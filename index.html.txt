@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Only For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="bg"></div>
+<div class="overlay"></div>
+
+<section id="login">
+  <h2>This place is only for you ❤️</h2>
+  <p>Enter our secret</p>
+  <input type="password" id="password" placeholder="Our secret">
+  <button onclick="unlock()">Enter</button>
+</section>
+
+<section id="story" class="hidden">
+  <p>I never planned to fall in love…</p>
+  <p>but then you smiled.</p>
+  <p>We met at <b>Bastian – At The Top</b>.</p>
+  <p>That smile became my home.</p>
+  <p>Every memory with you feels like destiny.</p>
+
+  <h2>Will you walk this life with me? 💍</h2>
+
+  <button onclick="accept()">Yes… Always ❤️</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

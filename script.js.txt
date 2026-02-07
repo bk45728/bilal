@@ -1,0 +1,27 @@
+const photos = [
+  "photos/1.jpg",
+  "photos/2.jpg",
+  "photos/3.jpg"
+];
+
+let index = 0;
+setInterval(() => {
+  document.getElementById("bg").style.backgroundImage =
+    `url(${photos[index]})`;
+  index = (index + 1) % photos.length;
+}, 5000);
+
+function unlock() {
+  if (document.getElementById("password").value === "muskanforever") {
+    document.getElementById("login").classList.add("hidden");
+    document.getElementById("story").classList.remove("hidden");
+  } else {
+    alert("Only you know this ❤️");
+  }
+}
+
+function accept() {
+  window.location.href =
+    "sms:+918591655720?body=" +
+    encodeURIComponent("I Love You Jaan ❤️");
+}
